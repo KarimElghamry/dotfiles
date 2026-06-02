@@ -7,6 +7,20 @@ return {
 			function(server_name)
 					require("lspconfig")[server_name].setup({})
 			end,
+			["basedpyright"] = function()
+				require("lspconfig").basedpyright.setup({
+					settings = {
+						basedpyright = {
+							analysis = {
+								typeCheckingMode = "standard",
+								autoSearchPaths = true,
+								useLibraryCodeForTypes = true,
+								diagnosticMode = "workspace",
+							},
+						},
+					},
+				})
+			end,
 		},
 	},
 	dependencies = {
