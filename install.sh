@@ -34,8 +34,10 @@ git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 # install ripgrep
 sudo apt-get install ripgrep -y
 
-# install pi coding agent
-sudo npm install -g @mariozechner/pi-coding-agent
+# install pi coding agent and it's extensions
+npm install -g @mariozechner/pi-coding-agent
+pi install npm:pi-web-access
+pi install npm:pi-mcp-adapter
 
 # ---------- shell ---------- #
 
