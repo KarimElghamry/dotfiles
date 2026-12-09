@@ -15,10 +15,12 @@ open_session() {
         exit 0
     fi
 
-    # otherwise, create a new tmux sessions
+    # otherwise, create a new tmux session
     tmux send -t $NAME "vim ." Enter 
-    tmux new-window -n pi "pi"
-    tmux new-window -n shell 
+    tmux new-window -n chat "pi"
+    tmux new-window -n planner "pi"
+    tmux new-window -n coder "pi"
+    tmux new-window -n shell
     tmux attach -t $NAME:0.0
 }
 
